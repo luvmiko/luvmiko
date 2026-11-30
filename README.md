@@ -8,4 +8,5 @@ Based in Oulu, Finland.
 
 Connect
 
-tietavainen.com · miko@tietavainen.com
+https://tietavainen.com
+miko@tietavainen.com
