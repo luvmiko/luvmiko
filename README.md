@@ -1,5 +1,3 @@
-Miko Tietäväinen
-
 Technology. Business. Engineering.
 
 I build software, infrastructure and systems that solve real business problems.
